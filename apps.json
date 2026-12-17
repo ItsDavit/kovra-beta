@@ -16,8 +16,26 @@
       "iconURL": "https://raw.githubusercontent.com/ItsDavit/macrolume-beta/main/icon.png",
       "tintColor": "1e7a45",
       "category": "lifestyle",
-      "appPermissions": { "entitlements": [], "privacy": {} },
-      "versions": []
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Macrolume uses the camera to scan food barcodes and to film a set for challenge proof.",
+          "NSFaceIDUsageDescription": "Allow Macrolume to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Macrolume records sound with challenge videos so your group can hear you say the proof code.",
+          "NSPhotoLibraryUsageDescription": "Macrolume lets you pick photos and videos of meals and lifts to share as reels with your friends."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-17",
+          "localizedDescription": "First test build: food and workout tracking, ranks, friends feed with comments and nudges, who's training now, groups, meal timelapses, free competitions. Send feedback from You → Settings → Send feedback.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.0.0-1/Macrolume.ipa",
+          "size": 11187146,
+          "minOSVersion": "16.4"
+        }
+      ]
     }
   ],
   "news": []
