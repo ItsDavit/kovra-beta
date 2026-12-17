@@ -1,0 +1,24 @@
+{
+  "name": "Macrolume Beta",
+  "identifier": "com.macrolume.beta",
+  "subtitle": "Test builds of Macrolume for friends.",
+  "description": "Early test builds of Macrolume. Send feedback from You → Settings → Send feedback.",
+  "iconURL": "https://raw.githubusercontent.com/ItsDavit/macrolume-beta/main/icon.png",
+  "website": "https://github.com/ItsDavit/macrolume-beta",
+  "tintColor": "1e7a45",
+  "apps": [
+    {
+      "name": "Macrolume",
+      "bundleIdentifier": "com.macrolume.app",
+      "developerName": "Macrolume",
+      "subtitle": "Food, lifting, ranks and friends.",
+      "localizedDescription": "Track calories, micronutrients and workouts, climb strength ranks, see which friends are training now, join groups, and enter free competitions during the test.",
+      "iconURL": "https://raw.githubusercontent.com/ItsDavit/macrolume-beta/main/icon.png",
+      "tintColor": "1e7a45",
+      "category": "lifestyle",
+      "appPermissions": { "entitlements": [], "privacy": {} },
+      "versions": []
+    }
+  ],
+  "news": []
+}
