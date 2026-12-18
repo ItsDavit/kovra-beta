@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.5.2",
+          "buildVersion": "2612180905",
+          "date": "2026-12-18",
+          "localizedDescription": "1.5.2: new sign-in and sign-up screens; sign-up is now two quick steps.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.5.2-2612180905/Kovra.ipa",
+          "size": 13402731,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.5.1",
           "buildVersion": "2612180845",
           "date": "2026-12-18",
