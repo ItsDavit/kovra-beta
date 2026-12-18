@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "2612180829",
+          "date": "2026-12-18",
+          "localizedDescription": "1.5.0: recipe pages with an ingredient checklist and numbered steps, meal pictures, kitchen search, store + button and distance slider, more icons.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.5.0-2612180829/Macrolume.ipa",
+          "size": 13361630,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "2612180527",
           "date": "2026-12-18",
