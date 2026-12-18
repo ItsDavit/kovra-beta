@@ -1,6 +1,6 @@
-# Macrolume beta (iPhone)
+# Kovra beta (iPhone)
 
-Thanks for testing Macrolume: food, lifting, ranks and friends in one app. This is an early test build, so expect rough edges and **tell us everything**: in the app go to **You → Settings → Send feedback** (Like, Dislike, Bug or Idea).
+Thanks for testing Kovra: food, lifting, ranks and friends in one app. This is an early test build, so expect rough edges and **tell us everything**: in the app go to **You → Settings → Send feedback** (Like, Dislike, Bug or Idea).
 
 Competitions are **free** during the test. Nothing in the app charges money.
 
@@ -13,21 +13,21 @@ You need a computer **once** to set SideStore up. After that, installs, updates 
 1. Set up SideStore by following the official guide: **https://docs.sidestore.io** (about 15 minutes).
 2. Open SideStore → **Sources** → **+**, and add:
    `https://raw.githubusercontent.com/ItsDavit/macrolume-beta/main/apps.json`
-3. Open **Browse**, find **Macrolume**, and tap **Get**.
+3. Open **Browse**, find **Kovra**, and tap **Get**.
 4. New builds show up under **My Apps**: tap **Update**. Refresh your apps at least once a week.
 
 ## Option B: Sideloadly (Windows or Mac, re-install weekly)
 
-1. Download the app file: **https://github.com/ItsDavit/macrolume-beta/releases/latest/download/Macrolume.ipa**
+1. Download the app file: **https://github.com/ItsDavit/macrolume-beta/releases/latest/download/Kovra.ipa**
 2. Install **Sideloadly** (https://sideloadly.io) and iTunes from apple.com (Windows) if you don't have it.
 3. Plug your iPhone in and tap **Trust** on the phone.
-4. Drag `Macrolume.ipa` into Sideloadly, enter your Apple ID, and click **Start**.
+4. Drag `Kovra.ipa` into Sideloadly, enter your Apple ID, and click **Start**.
 5. Do it again every 7 days, or when we post a new build.
 
 ## Option C: xtool (Mac, Linux, or Windows with WSL)
 
 ```
-xtool install Macrolume.ipa
+xtool install Kovra.ipa
 ```
 Use the same `.ipa` link as Option B. See https://github.com/xtool-org/xtool for setup.
 
@@ -35,7 +35,7 @@ Use the same `.ipa` link as Option B. See https://github.com/xtool-org/xtool for
 
 1. On the iPhone, open **Settings → General → VPN & Device Management**, tap your Apple ID, then **Trust**.
 2. If iOS asks for **Developer Mode**: **Settings → Privacy & Security → Developer Mode** → on, and let it restart.
-3. Open Macrolume, create an account, and confirm the 6-digit code from your email.
+3. Open Kovra, create an account, and confirm the 6-digit code from your email.
 4. Add friends by username (You → Social → Friends), join a group, start a workout, and try the competitions.
 
 ## What to try
