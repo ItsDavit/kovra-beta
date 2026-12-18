@@ -22,11 +22,24 @@
           "NSCameraUsageDescription": "Macrolume uses the camera to scan food barcodes and to film a set for challenge proof.",
           "NSContactsUsageDescription": "Macrolume checks your contacts’ email addresses (scrambled first, never stored) to find friends who already use the app.",
           "NSFaceIDUsageDescription": "Allow Macrolume to access your Face ID biometric data.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow Macrolume to access your location",
+          "NSLocationAlwaysUsageDescription": "Allow Macrolume to access your location",
+          "NSLocationWhenInUseUsageDescription": "Macrolume uses your location only when you tap “Find stores near me”, to list the closest grocery stores.",
           "NSMicrophoneUsageDescription": "Macrolume records sound with challenge videos so your group can hear you say the proof code.",
+          "NSMotionUsageDescription": "Allow Macrolume to detect your current motion activity",
           "NSPhotoLibraryUsageDescription": "Macrolume lets you pick photos and videos of meals and lifts to share as reels with your friends."
         }
       },
       "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "2612180223",
+          "date": "2026-12-18",
+          "localizedDescription": "Version 1.2.0: new loading animation, hold and slide across the tab bar, pick a routine in 3 questions, macro presets with Custom, find grocery stores near you, cleaner meal ideas, water by the cup or bottle, friendlier empty screens and more breathing room.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.2.0-2612180223/Macrolume.ipa",
+          "size": 11978719,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "2612180126",
