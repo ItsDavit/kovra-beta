@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.4.0",
+          "buildVersion": "2612180527",
+          "date": "2026-12-18",
+          "localizedDescription": "1.4.0: ready-made plans for every answer, Find stores near me works, pick your chain as you type, Food icons, Body preview, consistent subpage headers.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.4.0-2612180527/Macrolume.ipa",
+          "size": 13353057,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.3.3",
           "buildVersion": "2612180413",
           "date": "2026-12-18",
