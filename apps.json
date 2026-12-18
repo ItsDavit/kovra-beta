@@ -29,6 +29,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "2612180126",
+          "date": "2026-12-18",
+          "localizedDescription": "New: Liquid Glass tab bar, import recipes from a link, progress photos, your top % on ranks, a Stats tab with muscle recovery and graphs, refer friends with your invite code, plus Help & FAQ, What's new and Contact us in Settings.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.0.0-2612180126/Macrolume.ipa",
+          "size": 11792112,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "2612180010",
           "date": "2026-12-18",
           "localizedDescription": "Your feedback, round 1: loading screen, sign in first (email or Google), find friends from contacts, keyboard Done button, colors follow your accent, Light/Dark themes, calendar on the food screen, sliders for weekly goal and macros, imperial/metric everywhere, Settings as a menu. Fasting is gone. Send more feedback from You → Settings → Send feedback.",
