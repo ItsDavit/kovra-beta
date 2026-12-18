@@ -1,7 +1,9 @@
 # Test Kovra on your iPhone (free, 2 minutes)
 
 1. Install **Expo Go** from the App Store (free): https://apps.apple.com/app/expo-go/id982107779
-2. Open your iPhone **Camera** and point it at this code, then tap the banner that says "Open in Expo Go":
+2. Tap this link on your iPhone: **https://itsdavit.github.io/macrolume-beta/try/**
+
+   Or open your iPhone **Camera** and point it at this code, then tap the banner that says "Open in Expo Go":
 
    ![Kovra QR code](expo-go-qr.png)
 
