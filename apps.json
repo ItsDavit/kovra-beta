@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.3.1",
+          "buildVersion": "2612180315",
+          "date": "2026-12-18",
+          "localizedDescription": "Version 1.3.1: fixes 1.3.0 closing right after opening. Includes all the 1.3.0 animations.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.3.1-2612180315/Macrolume.ipa",
+          "size": 13289518,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.3.0",
           "buildVersion": "2612180252",
           "date": "2026-12-18",
