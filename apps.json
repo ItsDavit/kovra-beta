@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.3.3",
+          "buildVersion": "2612180413",
+          "date": "2026-12-18",
+          "localizedDescription": "1.3.3: fixes the crash after Start tracking (Liquid Glass tab bar), Continue and Back on every setup question, errors show on screen instead of closing.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.3.3-2612180413/Macrolume.ipa",
+          "size": 13345414,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.3.2",
           "buildVersion": "2612180354",
           "date": "2026-12-18",
