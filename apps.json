@@ -1,5 +1,5 @@
 {
-  "name": "Macrolume Beta",
+  "name": "Kovra Beta",
   "identifier": "com.macrolume.beta",
   "subtitle": "Test builds of Macrolume for friends.",
   "description": "Early test builds of Macrolume. Send feedback from You → Settings → Send feedback.",
@@ -8,7 +8,7 @@
   "tintColor": "1e7a45",
   "apps": [
     {
-      "name": "Macrolume",
+      "name": "Kovra",
       "bundleIdentifier": "com.macrolume.app",
       "developerName": "Macrolume",
       "subtitle": "Food, lifting, ranks and friends.",
@@ -19,18 +19,27 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "Macrolume uses the camera to scan food barcodes and to film a set for challenge proof.",
-          "NSContactsUsageDescription": "Macrolume checks your contacts’ email addresses (scrambled first, never stored) to find friends who already use the app.",
-          "NSFaceIDUsageDescription": "Allow Macrolume to access your Face ID biometric data.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow Macrolume to access your location",
-          "NSLocationAlwaysUsageDescription": "Allow Macrolume to access your location",
-          "NSLocationWhenInUseUsageDescription": "Macrolume uses your location only when you tap “Find stores near me”, to list the closest grocery stores.",
-          "NSMicrophoneUsageDescription": "Macrolume records sound with challenge videos so your group can hear you say the proof code.",
-          "NSMotionUsageDescription": "Allow Macrolume to detect your current motion activity",
-          "NSPhotoLibraryUsageDescription": "Macrolume lets you pick photos and videos of meals and lifts to share as reels with your friends."
+          "NSCameraUsageDescription": "Kovra uses the camera to scan food barcodes and to film a set for challenge proof.",
+          "NSContactsUsageDescription": "Kovra checks your contacts’ email addresses (scrambled first, never stored) to find friends who already use the app.",
+          "NSFaceIDUsageDescription": "Allow Kovra to access your Face ID biometric data.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow Kovra to access your location",
+          "NSLocationAlwaysUsageDescription": "Allow Kovra to access your location",
+          "NSLocationWhenInUseUsageDescription": "Kovra uses your location only when you tap “Find stores near me”, to list the closest grocery stores.",
+          "NSMicrophoneUsageDescription": "Kovra records sound with challenge videos so your group can hear you say the proof code.",
+          "NSMotionUsageDescription": "Allow Kovra to detect your current motion activity",
+          "NSPhotoLibraryUsageDescription": "Kovra lets you pick photos and videos of meals and lifts to share as reels with your friends."
         }
       },
       "versions": [
+        {
+          "version": "1.5.1",
+          "buildVersion": "2612180845",
+          "date": "2026-12-18",
+          "localizedDescription": "1.5.1: Macrolume is now Kovra. Same app, same account, nothing lost.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.5.1-2612180845/Kovra.ipa",
+          "size": 13359954,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.5.0",
           "buildVersion": "2612180829",
