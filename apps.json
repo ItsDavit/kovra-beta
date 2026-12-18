@@ -20,12 +20,22 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "Macrolume uses the camera to scan food barcodes and to film a set for challenge proof.",
+          "NSContactsUsageDescription": "Macrolume checks your contacts’ email addresses (scrambled first, never stored) to find friends who already use the app.",
           "NSFaceIDUsageDescription": "Allow Macrolume to access your Face ID biometric data.",
           "NSMicrophoneUsageDescription": "Macrolume records sound with challenge videos so your group can hear you say the proof code.",
           "NSPhotoLibraryUsageDescription": "Macrolume lets you pick photos and videos of meals and lifts to share as reels with your friends."
         }
       },
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "2612180010",
+          "date": "2026-12-18",
+          "localizedDescription": "Your feedback, round 1: loading screen, sign in first (email or Google), find friends from contacts, keyboard Done button, colors follow your accent, Light/Dark themes, calendar on the food screen, sliders for weekly goal and macros, imperial/metric everywhere, Settings as a menu. Fasting is gone. Send more feedback from You → Settings → Send feedback.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.0.0-2612180010/Macrolume.ipa",
+          "size": 11738217,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1",
