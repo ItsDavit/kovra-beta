@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.5.3",
+          "buildVersion": "2612180939",
+          "date": "2026-12-18",
+          "localizedDescription": "1.5.3: shorter Compete cards; tap Details for rules or Leaderboard for the top 10.",
+          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.5.3-2612180939/Kovra.ipa",
+          "size": 13402988,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.5.2",
           "buildVersion": "2612180905",
           "date": "2026-12-18",
