@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.6.0",
+          "buildVersion": "2612201901",
+          "date": "2026-12-20",
+          "localizedDescription": "1.6.0: quests, greeting by name, logo bar, new sign-in, animations, undo, drag to reorder, action reminders. New app id: delete the old Kovra/Macrolume app after installing.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.6.0-2612201901/Kovra.ipa",
+          "size": 14101891,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.5.3",
           "buildVersion": "2612180939",
           "date": "2026-12-18",
