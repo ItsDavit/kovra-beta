@@ -1,6 +1,6 @@
 {
   "name": "Kovra Beta",
-  "identifier": "com.macrolume.beta",
+  "identifier": "com.kovra.beta",
   "subtitle": "Test builds of Kovra for friends.",
   "description": "Early test builds of Kovra. Send feedback from You → Settings → Send feedback.",
   "iconURL": "https://raw.githubusercontent.com/ItsDavit/kovra-beta/main/icon.png",
@@ -9,7 +9,7 @@
   "apps": [
     {
       "name": "Kovra",
-      "bundleIdentifier": "com.macrolume.app",
+      "bundleIdentifier": "com.kovra.app",
       "developerName": "Kovra",
       "subtitle": "Food, lifting, ranks and friends.",
       "localizedDescription": "Track calories, micronutrients and workouts, climb strength ranks, see which friends are training now, join groups, and enter free competitions during the test.",
