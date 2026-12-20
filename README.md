@@ -12,13 +12,13 @@ You need a computer **once** to set SideStore up. After that, installs, updates 
 
 1. Set up SideStore by following the official guide: **https://docs.sidestore.io** (about 15 minutes).
 2. Open SideStore → **Sources** → **+**, and add:
-   `https://raw.githubusercontent.com/ItsDavit/macrolume-beta/main/apps.json`
+   `https://raw.githubusercontent.com/ItsDavit/kovra-beta/main/apps.json`
 3. Open **Browse**, find **Kovra**, and tap **Get**.
 4. New builds show up under **My Apps**: tap **Update**. Refresh your apps at least once a week.
 
 ## Option B: Sideloadly (Windows or Mac, re-install weekly)
 
-1. Download the app file: **https://github.com/ItsDavit/macrolume-beta/releases/latest/download/Kovra.ipa**
+1. Download the app file: **https://github.com/ItsDavit/kovra-beta/releases/latest/download/Kovra.ipa**
 2. Install **Sideloadly** (https://sideloadly.io) and iTunes from apple.com (Windows) if you don't have it.
 3. Plug your iPhone in and tap **Trust** on the phone.
 4. Drag `Kovra.ipa` into Sideloadly, enter your Apple ID, and click **Start**.

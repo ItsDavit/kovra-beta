@@ -1,19 +1,19 @@
 {
   "name": "Kovra Beta",
   "identifier": "com.macrolume.beta",
-  "subtitle": "Test builds of Macrolume for friends.",
-  "description": "Early test builds of Macrolume. Send feedback from You → Settings → Send feedback.",
-  "iconURL": "https://raw.githubusercontent.com/ItsDavit/macrolume-beta/main/icon.png",
-  "website": "https://github.com/ItsDavit/macrolume-beta",
+  "subtitle": "Test builds of Kovra for friends.",
+  "description": "Early test builds of Kovra. Send feedback from You → Settings → Send feedback.",
+  "iconURL": "https://raw.githubusercontent.com/ItsDavit/kovra-beta/main/icon.png",
+  "website": "https://github.com/ItsDavit/kovra-beta",
   "tintColor": "1e7a45",
   "apps": [
     {
       "name": "Kovra",
       "bundleIdentifier": "com.macrolume.app",
-      "developerName": "Macrolume",
+      "developerName": "Kovra",
       "subtitle": "Food, lifting, ranks and friends.",
       "localizedDescription": "Track calories, micronutrients and workouts, climb strength ranks, see which friends are training now, join groups, and enter free competitions during the test.",
-      "iconURL": "https://raw.githubusercontent.com/ItsDavit/macrolume-beta/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/ItsDavit/kovra-beta/main/icon.png",
       "tintColor": "1e7a45",
       "category": "lifestyle",
       "appPermissions": {
@@ -36,7 +36,7 @@
           "buildVersion": "2612180939",
           "date": "2026-12-18",
           "localizedDescription": "1.5.3: shorter Compete cards; tap Details for rules or Leaderboard for the top 10.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.5.3-2612180939/Kovra.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.5.3-2612180939/Kovra.ipa",
           "size": 13402988,
           "minOSVersion": "16.4"
         },
@@ -45,7 +45,7 @@
           "buildVersion": "2612180905",
           "date": "2026-12-18",
           "localizedDescription": "1.5.2: new sign-in and sign-up screens; sign-up is now two quick steps.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.5.2-2612180905/Kovra.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.5.2-2612180905/Kovra.ipa",
           "size": 13402731,
           "minOSVersion": "16.4"
         },
@@ -54,7 +54,7 @@
           "buildVersion": "2612180845",
           "date": "2026-12-18",
           "localizedDescription": "1.5.1: Macrolume is now Kovra. Same app, same account, nothing lost.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.5.1-2612180845/Kovra.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.5.1-2612180845/Kovra.ipa",
           "size": 13359954,
           "minOSVersion": "16.4"
         },
@@ -63,7 +63,7 @@
           "buildVersion": "2612180829",
           "date": "2026-12-18",
           "localizedDescription": "1.5.0: recipe pages with an ingredient checklist and numbered steps, meal pictures, kitchen search, store + button and distance slider, more icons.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.5.0-2612180829/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.5.0-2612180829/Macrolume.ipa",
           "size": 13361630,
           "minOSVersion": "16.4"
         },
@@ -72,7 +72,7 @@
           "buildVersion": "2612180527",
           "date": "2026-12-18",
           "localizedDescription": "1.4.0: ready-made plans for every answer, Find stores near me works, pick your chain as you type, Food icons, Body preview, consistent subpage headers.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.4.0-2612180527/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.4.0-2612180527/Macrolume.ipa",
           "size": 13353057,
           "minOSVersion": "16.4"
         },
@@ -81,7 +81,7 @@
           "buildVersion": "2612180413",
           "date": "2026-12-18",
           "localizedDescription": "1.3.3: fixes the crash after Start tracking (Liquid Glass tab bar), Continue and Back on every setup question, errors show on screen instead of closing.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.3.3-2612180413/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.3.3-2612180413/Macrolume.ipa",
           "size": 13345414,
           "minOSVersion": "16.4"
         },
@@ -90,7 +90,7 @@
           "buildVersion": "2612180354",
           "date": "2026-12-18",
           "localizedDescription": "1.3.2: fixes the crash after setup, new one-question setup, profile saved with your account, bigger macro plans.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.3.2-2612180354/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.3.2-2612180354/Macrolume.ipa",
           "size": 13345089,
           "minOSVersion": "16.4"
         },
@@ -99,7 +99,7 @@
           "buildVersion": "2612180315",
           "date": "2026-12-18",
           "localizedDescription": "Version 1.3.1: fixes 1.3.0 closing right after opening. Includes all the 1.3.0 animations.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.3.1-2612180315/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.3.1-2612180315/Macrolume.ipa",
           "size": 13289518,
           "minOSVersion": "16.4"
         },
@@ -108,7 +108,7 @@
           "buildVersion": "2612180252",
           "date": "2026-12-18",
           "localizedDescription": "Version 1.3.0: smooth animations everywhere (pages slide in, tabs fade, sheets rise, buttons respond to your press), sliding tab pills, odometer numbers, self-drawing checkmarks and light haptics.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.3.0-2612180252/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.3.0-2612180252/Macrolume.ipa",
           "size": 13288649,
           "minOSVersion": "16.4"
         },
@@ -117,7 +117,7 @@
           "buildVersion": "2612180223",
           "date": "2026-12-18",
           "localizedDescription": "Version 1.2.0: new loading animation, hold and slide across the tab bar, pick a routine in 3 questions, macro presets with Custom, find grocery stores near you, cleaner meal ideas, water by the cup or bottle, friendlier empty screens and more breathing room.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.2.0-2612180223/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.2.0-2612180223/Macrolume.ipa",
           "size": 11978719,
           "minOSVersion": "16.4"
         },
@@ -126,7 +126,7 @@
           "buildVersion": "2612180126",
           "date": "2026-12-18",
           "localizedDescription": "New: Liquid Glass tab bar, import recipes from a link, progress photos, your top % on ranks, a Stats tab with muscle recovery and graphs, refer friends with your invite code, plus Help & FAQ, What's new and Contact us in Settings.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.0.0-2612180126/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.0.0-2612180126/Macrolume.ipa",
           "size": 11792112,
           "minOSVersion": "16.4"
         },
@@ -135,7 +135,7 @@
           "buildVersion": "2612180010",
           "date": "2026-12-18",
           "localizedDescription": "Your feedback, round 1: loading screen, sign in first (email or Google), find friends from contacts, keyboard Done button, colors follow your accent, Light/Dark themes, calendar on the food screen, sliders for weekly goal and macros, imperial/metric everywhere, Settings as a menu. Fasting is gone. Send more feedback from You → Settings → Send feedback.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.0.0-2612180010/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.0.0-2612180010/Macrolume.ipa",
           "size": 11738217,
           "minOSVersion": "16.4"
         },
@@ -144,7 +144,7 @@
           "buildVersion": "1",
           "date": "2026-12-17",
           "localizedDescription": "First test build: food and workout tracking, ranks, friends feed with comments and nudges, who's training now, groups, meal timelapses, free competitions. Send feedback from You → Settings → Send feedback.",
-          "downloadURL": "https://github.com/ItsDavit/macrolume-beta/releases/download/v1.0.0-1/Macrolume.ipa",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.0.0-1/Macrolume.ipa",
           "size": 11187146,
           "minOSVersion": "16.4"
         }
