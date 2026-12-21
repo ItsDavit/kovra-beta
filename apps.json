@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.7.7",
+          "buildVersion": "2612212257",
+          "date": "2026-12-21",
+          "localizedDescription": "1.7.7: real photos for every competition and the sign-in page, icons on Scan / Quick add / New food",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.7.7-2612212257/Kovra.ipa",
+          "size": 19790545,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.7.6",
           "buildVersion": "2612212234",
           "date": "2026-12-21",
