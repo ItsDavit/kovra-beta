@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.7.3",
+          "buildVersion": "2612212103",
+          "date": "2026-12-21",
+          "localizedDescription": "1.7.3: profile pictures, logo in the corner, Nutrients animation, paid competitions",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.7.3-2612212103/Kovra.ipa",
+          "size": 14992877,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.7.2",
           "buildVersion": "2612212039",
           "date": "2026-12-21",
