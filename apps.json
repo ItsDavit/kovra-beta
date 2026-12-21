@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.7.4",
+          "buildVersion": "2612212142",
+          "date": "2026-12-21",
+          "localizedDescription": "1.7.4: Home and Lock Screen widgets, 3-column food grid, back buttons everywhere, US paid regions",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.7.4-2612212142/Kovra.ipa",
+          "size": 18753194,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.7.3",
           "buildVersion": "2612212103",
           "date": "2026-12-21",
