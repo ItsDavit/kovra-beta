@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.7.2",
+          "buildVersion": "2612212039",
+          "date": "2026-12-21",
+          "localizedDescription": "1.7.2: new competitions now appear without updating the app",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.7.2-2612212039/Kovra.ipa",
+          "size": 14486926,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.7.1",
           "buildVersion": "2612210259",
           "date": "2026-12-21",
