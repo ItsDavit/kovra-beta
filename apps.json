@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.7.1",
+          "buildVersion": "2612210259",
+          "date": "2026-12-21",
+          "localizedDescription": "1.7.1: security fixes (private account checks, safer payments). Includes everything from 1.7.0.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.7.1-2612210259/Kovra.ipa",
+          "size": 14486685,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.7.0",
           "buildVersion": "2612210241",
           "date": "2026-12-21",
