@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "2612210241",
+          "date": "2026-12-21",
+          "localizedDescription": "1.7.0: quest league with friends, new Compete look, Apple's Liquid Glass tab bar, centered logo, one spacing system, tap animation on everything, bigger meal buttons.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.7.0-2612210241/Kovra.ipa",
+          "size": 14486578,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.6.0",
           "buildVersion": "2612201901",
           "date": "2026-12-20",
