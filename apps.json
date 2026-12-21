@@ -33,6 +33,15 @@
       "versions": [
         {
           "version": "1.7.5",
+          "buildVersion": "2612212213",
+          "date": "2026-12-21",
+          "localizedDescription": "1.7.5: fixed install (widget extension is now a normal release build)",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.7.5-2612212213/Kovra.ipa",
+          "size": 18734613,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "1.7.5",
           "buildVersion": "2612212157",
           "date": "2026-12-21",
           "localizedDescription": "1.7.5: competition details page, food pop-up, Show/Hide, day change animation",
