@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.7.6",
+          "buildVersion": "2612212234",
+          "date": "2026-12-21",
+          "localizedDescription": "1.7.6: compete prize pools and pictures, one-tap meal adding, workouts as exercise, smooth day slide, new sign-in, bigger workout card",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.7.6-2612212234/Kovra.ipa",
+          "size": 18737584,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.7.5",
           "buildVersion": "2612212213",
           "date": "2026-12-21",
