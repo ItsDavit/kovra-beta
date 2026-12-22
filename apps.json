@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.9.2",
+          "buildVersion": "2612222137",
+          "date": "2026-12-22",
+          "localizedDescription": "Everything you log is saved to your account now, so any phone you sign in on has it. Works offline and catches up when you're back online.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.9.2-2612222137/Kovra.ipa",
+          "size": 19818622,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.9.1",
           "buildVersion": "2612222010",
           "date": "2026-12-22",
