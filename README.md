@@ -4,6 +4,17 @@ Thanks for testing Kovra: food, lifting, ranks and friends in one app. This is a
 
 Competitions are **free** during the test. Nothing in the app charges money.
 
+## Easiest: Expo Go (no computer, iPhone or Android)
+
+1. Install **Expo Go**: [App Store](https://apps.apple.com/app/expo-go/id982107779) or [Google Play](https://play.google.com/store/apps/details?id=host.exp.exponent).
+2. On your phone, open **https://itsdavit.github.io/kovra-beta/try/** and tap **Open in Expo Go**.
+3. Kovra opens inside Expo Go. Next time, open Expo Go and tap Kovra under **Recently opened**.
+
+New builds arrive on their own: close Kovra fully and open it again to get the latest. Nothing expires after 7 days.
+Home Screen widgets only work in the sideloaded app below.
+
+## Or sideload the full app (iPhone)
+
 You need an iPhone on iOS 16.4 or newer and a free Apple ID. Apple limits free accounts to **3 sideloaded apps at a time**, and each install lasts **7 days** before it has to be refreshed. Pick **one** way to install:
 
 ## Option A: SideStore (recommended: updates from your phone)
