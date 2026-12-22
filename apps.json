@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.8.0",
+          "buildVersion": "2612220004",
+          "date": "2026-12-22",
+          "localizedDescription": "1.8.0: new competitions can bring their own photo without an app update",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.8.0-2612220004/Kovra.ipa",
+          "size": 19791899,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.7.9",
           "buildVersion": "2612212352",
           "date": "2026-12-21",
