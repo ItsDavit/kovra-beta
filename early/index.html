@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kovra early access</title>
-<meta name="description" content="Compete on your lifts for real cash prizes, and track your food, workouts and strength rank. Join the Kovra early access list.">
+<meta name="description" content="Train with your friends and win real money from your workouts. Join the Kovra early access list.">
 <meta property="og:title" content="Kovra early access">
-<meta property="og:description" content="Lift heavy. Win real money.">
+<meta property="og:description" content="Train with friends. Win real money.">
 <meta name="theme-color" content="#111113">
 <link rel="icon" href="a/icon.png">
 <link rel="preload" href="a/sora.woff2" as="font" type="font/woff2" crossorigin>
@@ -42,6 +42,7 @@ button:disabled{opacity:.6;cursor:default}
 .err{color:#FF8A8A}.err:empty{display:none}
 .small{font-size:14px}
 .done{display:grid;gap:12px}.done h2{outline:0}.done b{overflow-wrap:anywhere}
+.done button{justify-self:start}#copied:empty{display:none}
 .done a:not(.coffee){color:#3DBE72}
 .coffee{justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 20px;border:1px solid #6C6C75;border-radius:24px;color:#F2F2F3;font-weight:600;font-size:16px;text-decoration:none}
 .coffee:hover{border-color:#F2F2F3}
@@ -88,8 +89,8 @@ footer a{color:inherit}
 <section class="dark"><div class="in hero">
   <p class="brand"><svg width="36" height="36" viewBox="140 140 744 744" aria-hidden="true"><circle cx="512" cy="512" r="330" fill="none" stroke="#2C2C2E" stroke-width="77"/><path d="M512 182A330 330 0 1 1 182 512" fill="none" stroke="#3DBE72" stroke-width="77" stroke-linecap="round"/><path d="M332 512H692" stroke="#F2F2F3" stroke-width="45"/><path d="M332 445V580M692 445V580" stroke="#F2F2F3" stroke-width="37" stroke-linecap="round"/><path d="M383 412V612M641 412V612" stroke="#F2F2F3" stroke-width="45" stroke-linecap="round"/></svg>Kovra</p>
   <div class="copy">
-    <h1><span>Lift heavy. </span><span>Win real money.</span></h1>
-    <p class="soft">Enter a lifting competition, film your set and win cash if you place. Kovra also tracks your food, workouts and strength rank, free. Join the list and you get in early.</p>
+    <h1><span>Train with friends. </span><span>Win real money.</span></h1>
+    <p class="soft">Put money on your gym days with your friends. Miss your days and you’re out. Whoever makes it splits the losers’ money. Join the list and you get in early.</p>
     <form id="join" novalidate>
       <label for="email">Your email</label>
       <div class="row">
@@ -102,6 +103,8 @@ footer a{color:inherit}
     <div id="done" class="done" hidden>
       <h2 id="place" tabindex="-1"></h2>
       <p class="soft">We’ll email <b id="who"></b> when it’s your turn. Invites go out in the order people joined.</p>
+      <button type="button" id="invite">Invite your gym friends</button>
+      <p id="copied" class="soft small" role="status"></p>
       <p><a href="https://www.instagram.com/kovra_app/">Follow @kovra_app</a> to see it come together.</p>
       <a class="coffee" target="_blank" rel="noopener" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1a3 3 0 0 1 0 6h-1M8 2v3M13 2v3"/></svg>Buy me a coffee</a>
     </div>
@@ -111,7 +114,13 @@ footer a{color:inherit}
 </div></section>
 
 <section class="green"><div class="in">
-  <h2>How you win</h2>
+  <h2>Challenge your friends</h2>
+  <ol class="steps">
+    <li><h3>Put in the same</h3><p>Pick an amount and how many gym days a week. Or play for free.</p></li>
+    <li><h3>Prove every gym day</h3><p>Take a gym selfie in the app each day you go. Your friends check it.</p></li>
+    <li><h3>Don’t miss</h3><p>Miss your days and you lose what you put in. Make it and you get yours back plus an even share of the losers’ money, minus Kovra’s fee.</p></li>
+  </ol>
+  <h2>Or take on everyone</h2>
   <ol class="steps">
     <li><h3>Put in $5</h3><p>Pick a weekly or monthly competition: biggest bench, squat, deadlift or press, pound for pound, or most improved.</p></li>
     <li><h3>Film your lift</h3><p>Record it in the app while you say a fresh code. The other entrants check it, and a person watches every winning video.</p></li>
@@ -119,7 +128,7 @@ footer a{color:inherit}
   </ol>
   <div class="sum"><p>With 20 lifters in at $5</p>
     <dl><div><dt>Goes in</dt><dd>$100</dd></div><div><dt>Split by the top 2</dt><dd>$91</dd></div><div><dt>Kovra keeps</dt><dd>$9</dd></div></dl></div>
-  <p class="small">Paid competitions open when Kovra launches. Prizes are in Canadian dollars and depend on how many people enter. 18+, in Canada and the US states that allow it. Void where prohibited. Daily competitions are free.</p>
+  <p class="small">Paid challenges and competitions open when Kovra launches. Prizes are in Canadian dollars and depend on how many people enter. 18+, in Canada and the US states that allow it. Void where prohibited. Daily competitions are free.</p>
 </div></section>
 
 <section class="light"><div class="in">
@@ -130,17 +139,17 @@ footer a{color:inherit}
 
 <section class="dark"><div class="in two">
   <div><div class="shot"><img src="a/food.webp" width="640" height="1333" loading="lazy" alt="Kovra’s Food page: 975 calories left today, with protein, carbs, fat, fiber, vitamin C and sodium around the ring"></div>
-  <div class="txt"><h3>Eat right</h3><p class="soft">Search, scan or quick add a meal in seconds. Your food log stays on your phone.</p></div></div>
+  <div class="txt"><h3>Eat right</h3><p class="soft">Search, scan or quick add a meal in seconds. Your food log is saved to your account.</p></div></div>
   <div><div class="shot"><img src="a/nutrients.webp" width="640" height="1333" loading="lazy" alt="Kovra’s Nutrients page: progress bars for calories, protein, fiber, potassium, calcium, iron and more"></div>
   <div class="txt"><h3>See every vitamin</h3><p class="soft">Every vitamin and mineral, with what you’ve had and what you’re short on.</p></div></div>
-  <div class="close"><h2>Get in before your friends do.</h2><a class="btn" href="#join" id="up">Get early access</a></div>
+  <div class="close"><h2>Get in with your friends.</h2><a class="btn" href="#join" id="up">Get early access</a></div>
 </div></section>
 </main>
 <footer class="dark"><div class="in small soft">
   <a class="coffee" target="_blank" rel="noopener" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1a3 3 0 0 1 0 6h-1M8 2v3M13 2v3"/></svg>Buy me a coffee</a>
   <dialog id="coffee" aria-label="Buy me a coffee"><button type="button">Close</button></dialog>
   <p class="tip" hidden>Coffees help build Kovra. They don’t change your place on the list or enter you in a competition.</p>
-  <p>We save your email and when you joined, only to run early access. Want off the list? Message <a href="https://www.instagram.com/kovra_app/">@kovra_app</a> and we’ll delete it.</p>
+  <p>We save your email and when you joined, only to run early access. We also count visits to this page, with nothing about who visited. Want off the list? Message <a href="https://www.instagram.com/kovra_app/">@kovra_app</a> and we’ll delete it.</p>
   <p>App screens show sample data.</p>
 </div></footer>
 
@@ -151,6 +160,14 @@ footer a{color:inherit}
   const API = LOCAL ? '' : 'https://saihewmxdlkcqjgndexm.supabase.co';
   const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNhaWhld214ZGxrY3FqZ25kZXhtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NjU0MjAsImV4cCI6MjExMzA0MTQyMH0.isl0t8xRyLOj3f5DZ7sPxBNHmQA7NCW-p_RnKh-2ncs'; // public by design: it can only add to the list
   const $ = id => document.getElementById(id);
+
+  // Adds one to today's visit count, once per tab. If it fails, the page carries on.
+  try {
+    if (!sessionStorage.visited) {
+      sessionStorage.visited = 1;
+      fetch(`${API}/rest/v1/rpc/count_waitlist_visit`, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY }, body: '{}' }).catch(() => {});
+    }
+  } catch {}
 
   // The Buy Me a Coffee page. Empty hides the buttons.
   const COFFEE = 'https://buymeacoffee.com/kovra';
@@ -192,6 +209,15 @@ footer a{color:inherit}
     } catch {
       wrong('That didn’t go through. Try again in a minute.');
     } finally { $('go').disabled = false; $('go').textContent = 'Get early access'; }
+  });
+  $('invite').addEventListener('click', async () => {
+    const url = location.origin + location.pathname;
+    const text = 'Train with me on Kovra. We put money on our gym days, and whoever makes it splits the losers’ money. Get on the early access list:';
+    if (navigator.share) {
+      try { return await navigator.share({ text, url }); } catch (e) { if (e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(`${text} ${url}`); $('copied').textContent = 'Invite copied. Paste it in your group chat.'; }
+    catch { $('copied').textContent = `Send your friends this link: ${url}`; }
   });
   $('up').addEventListener('click', () => $('email').focus({ preventScroll: true }));
 
