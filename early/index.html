@@ -42,7 +42,13 @@ button:disabled{opacity:.6;cursor:default}
 .err{color:#FF8A8A}.err:empty{display:none}
 .small{font-size:14px}
 .done{display:grid;gap:12px}.done h2{outline:0}.done b{overflow-wrap:anywhere}
-.done a{color:#3DBE72}
+.done a:not(.coffee){color:#3DBE72}
+.coffee{justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 20px;border:1px solid #6C6C75;border-radius:24px;color:#F2F2F3;font-weight:600;font-size:16px;text-decoration:none}
+.coffee:hover{border-color:#F2F2F3}
+#coffee{width:min(420px,100vw - 24px);max-width:none;height:min(680px,100dvh - 24px);max-height:none;margin:auto;padding:0;border:0;border-radius:20px;overflow:hidden;background:#fff}
+#coffee::backdrop{background:rgba(0,0,0,.7)}
+#coffee iframe{display:block;width:100%;height:calc(100% - 48px);border:0}
+#coffee button{display:block;border-radius:0;width:100%;height:48px;border:0;background:#1B1B1F;color:#F2F2F3;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
 .poster{position:relative;height:430px;border-radius:24px;overflow:hidden;margin-bottom:32px}
 .poster img{width:100%;height:100%;object-fit:cover;object-position:50% 75%}
 .poster::after{content:"";position:absolute;inset:0;background:#111113;opacity:.55}
@@ -97,6 +103,7 @@ footer a{color:inherit}
       <h2 id="place" tabindex="-1"></h2>
       <p class="soft">We’ll email <b id="who"></b> when it’s your turn. Invites go out in the order people joined.</p>
       <p><a href="https://www.instagram.com/kovra_app/">Follow @kovra_app</a> to see it come together.</p>
+      <a class="coffee" target="_blank" rel="noopener" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1a3 3 0 0 1 0 6h-1M8 2v3M13 2v3"/></svg>Buy me a coffee</a>
     </div>
   </div>
   <div class="poster"><img src="a/deadlift.webp" width="667" height="1000" alt="A lifter pulling a loaded bar off the floor">
@@ -130,6 +137,9 @@ footer a{color:inherit}
 </div></section>
 </main>
 <footer class="dark"><div class="in small soft">
+  <a class="coffee" target="_blank" rel="noopener" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1a3 3 0 0 1 0 6h-1M8 2v3M13 2v3"/></svg>Buy me a coffee</a>
+  <dialog id="coffee" aria-label="Buy me a coffee"><button type="button">Close</button></dialog>
+  <p class="tip" hidden>Coffees help build Kovra. They don’t change your place on the list or enter you in a competition.</p>
   <p>We save your email and when you joined, only to run early access. Want off the list? Message <a href="https://www.instagram.com/kovra_app/">@kovra_app</a> and we’ll delete it.</p>
   <p>App screens show sample data.</p>
 </div></footer>
@@ -141,6 +151,29 @@ footer a{color:inherit}
   const API = LOCAL ? '' : 'https://saihewmxdlkcqjgndexm.supabase.co';
   const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNhaWhld214ZGxrY3FqZ25kZXhtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NjU0MjAsImV4cCI6MjExMzA0MTQyMH0.isl0t8xRyLOj3f5DZ7sPxBNHmQA7NCW-p_RnKh-2ncs'; // public by design: it can only add to the list
   const $ = id => document.getElementById(id);
+
+  // The Buy Me a Coffee page. Empty hides the buttons.
+  const COFFEE = 'https://buymeacoffee.com/kovra';
+  if (COFFEE) {
+    // The payment box opens on this page and loads on the first tap. The plain link stays for new-tab clicks and old browsers.
+    const box = document.getElementById('coffee');
+    box.querySelector('button').onclick = () => box.close();
+    box.onclick = e => { if (e.target === box) box.close(); };
+    document.querySelectorAll('.coffee').forEach(a => {
+      a.href = COFFEE; a.hidden = false;
+      a.onclick = e => {
+        if (!box.showModal || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        if (!box.querySelector('iframe')) {
+          const f = document.createElement('iframe');
+          f.title = 'Buy me a coffee'; f.allow = 'payment'; f.src = COFFEE.replace('.com/', '.com/widget/page/');
+          box.append(f);
+        }
+        box.showModal();
+      };
+    });
+    document.querySelector('.tip').hidden = false;
+  }
 
   $('join').addEventListener('submit', async e => {
     e.preventDefault();
