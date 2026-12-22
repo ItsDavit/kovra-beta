@@ -28,7 +28,7 @@ No computer needed, and it never expires. Needs Android 7 or newer.
 2. On your phone, open **https://itsdavit.github.io/kovra-beta/try/** and tap **Open in Expo Go**.
 3. Kovra opens inside Expo Go. Next time, open Expo Go and tap Kovra under **Recently opened**.
 
-New builds arrive on their own: close Kovra fully and open it again to get the latest. Nothing expires after 7 days.
+New builds arrive on their own: close Kovra fully and open it again to get the latest. Nothing expires after 7 days. What you log is saved to your account, so it is there if you switch to the full app or another phone.
 Home Screen widgets only work in the sideloaded iPhone app below.
 
 ## Or sideload the full app (iPhone)
