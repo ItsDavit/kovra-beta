@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.8.4",
+          "buildVersion": "2612220630",
+          "date": "2026-12-22",
+          "localizedDescription": "1.8.4: lb/kg switches keep your exact numbers, Add to log at the top, plans lay out their sets",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.8.4-2612220630/Kovra.ipa",
+          "size": 19797554,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.8.3",
           "buildVersion": "2612220601",
           "date": "2026-12-22",
