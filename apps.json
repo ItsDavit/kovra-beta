@@ -19,7 +19,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "Kovra uses the camera to scan food barcodes and to film a set for challenge proof.",
+          "NSCameraUsageDescription": "Kovra uses the camera to scan food barcodes and to film a set or take a gym selfie for challenge proof.",
           "NSContactsUsageDescription": "Kovra checks your contacts’ email addresses (scrambled first, never stored) to find friends who already use the app.",
           "NSFaceIDUsageDescription": "Allow Kovra to access your Face ID biometric data.",
           "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow Kovra to access your location",
@@ -31,6 +31,15 @@
         }
       },
       "versions": [
+        {
+          "version": "1.9.1",
+          "buildVersion": "2612222010",
+          "date": "2026-12-22",
+          "localizedDescription": "New Friends tab: gym challenges with your friends, for money or free. Rankings moved inside it. Now on Android too.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.9.1-2612222010/Kovra.ipa",
+          "size": 19809042,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.8.4",
           "buildVersion": "2612220630",
