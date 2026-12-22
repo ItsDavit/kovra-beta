@@ -16,7 +16,7 @@ No computer needed, and it never expires. Needs Android 7 or newer.
 4. Tap **Install**. If Google Play Protect asks, tap **More details → Install anyway**, or let it scan the app first.
 5. Open Kovra, create an account (or sign in), and confirm the 6-digit code from your email.
 
-**Updating:** open the same link again and install over the top. Your data stays. Don’t uninstall first, because that erases the food and weight history kept on your phone.
+**Updating:** open the same link again and install over the top. Your data stays. Coming from 1.9.1 or older? Don’t uninstall first: open the new version once while online so everything saves to your account (**You → Settings → Saved data** tells you when). After that, any phone you sign in on has it, except progress photos, which stay on the phone.
 
 **If it won’t install:** in some countries (Brazil, Indonesia, Singapore and Thailand so far) Google adds extra steps for apps from outside the Play Store. Follow what Android shows, or use Expo Go below. Samsung phones may also need **Settings → Security and privacy → Auto Blocker** turned off while you install; turn it back on afterwards.
 
