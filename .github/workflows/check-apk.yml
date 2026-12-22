@@ -1,0 +1,37 @@
+# Installs an APK from one of this repo's releases on an emulator, opens it and keeps a screenshot.
+# gh workflow run check-apk.yml -f tag=<release tag>
+name: Check the APK opens
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: Release tag, required: true }
+permissions: { contents: read }
+jobs:
+  opens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Download it
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.tag }}" }
+        run: gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern Kovra.apk && sha256sum Kovra.apk
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          script: |
+            adb install Kovra.apk
+            adb logcat -c
+            adb shell monkey -p com.kovra.app -c android.intent.category.LAUNCHER 1
+            sleep 40
+            adb exec-out screencap -p > opened.png
+            adb logcat -d > log.txt
+            adb shell pidof com.kovra.app
+            ! grep -E "FATAL EXCEPTION|ReactNativeJS.*Error" log.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: apk-check, path: "opened.png\nlog.txt", retention-days: 7 }
