@@ -1,8 +1,26 @@
-# Kovra beta (iPhone)
+# Kovra beta (iPhone and Android)
 
 Thanks for testing Kovra: food, lifting, ranks and friends in one app. This is an early test build, so expect rough edges and **tell us everything**: in the app go to **You → Settings → Send feedback** (Like, Dislike, Bug or Idea).
 
-Competitions are **free** during the test. Nothing in the app charges money.
+Some competitions and friends challenges have an entry fee. You always see the amount before paying, and they are 18+. Everything else is free, so stick to the free ones while testing.
+
+**Android:** [download Kovra.apk](https://github.com/ItsDavit/kovra-beta/releases/latest/download/Kovra.apk) and tap it ([steps](#android-install-the-app)). **iPhone:** use [Expo Go](#easiest-expo-go-no-computer-iphone-or-android), or [sideload the full app](#or-sideload-the-full-app-iphone).
+
+## Android: install the app
+
+No computer needed, and it never expires. Needs Android 7 or newer.
+
+1. On your Android phone, open this link: **https://github.com/ItsDavit/kovra-beta/releases/latest/download/Kovra.apk**
+2. When the download finishes, tap **Open** (or find `Kovra.apk` in your **Files** app → Downloads and tap it). If the browser warns that the file might be harmful, tap **Download anyway**: it says that for every app from outside Google Play.
+3. The first time, Android says your browser isn’t allowed to install apps. Tap **Settings**, turn on **Allow from this source**, then go back.
+4. Tap **Install**. If Google Play Protect asks, tap **More details → Install anyway**, or let it scan the app first.
+5. Open Kovra, create an account (or sign in), and confirm the 6-digit code from your email.
+
+**Updating:** open the same link again and install over the top. Your data stays. Don’t uninstall first, because that erases the food and weight history kept on your phone.
+
+**If it won’t install:** in some countries (Brazil, Indonesia, Singapore and Thailand so far) Google adds extra steps for apps from outside the Play Store. Follow what Android shows, or use Expo Go below. Samsung phones may also need **Settings → Security and privacy → Auto Blocker** turned off while you install; turn it back on afterwards.
+
+**Not on Android yet:** Home Screen widgets.
 
 ## Easiest: Expo Go (no computer, iPhone or Android)
 
@@ -11,7 +29,7 @@ Competitions are **free** during the test. Nothing in the app charges money.
 3. Kovra opens inside Expo Go. Next time, open Expo Go and tap Kovra under **Recently opened**.
 
 New builds arrive on their own: close Kovra fully and open it again to get the latest. Nothing expires after 7 days.
-Home Screen widgets only work in the sideloaded app below.
+Home Screen widgets only work in the sideloaded iPhone app below.
 
 ## Or sideload the full app (iPhone)
 
@@ -42,12 +60,12 @@ xtool install Kovra.ipa
 ```
 Use the same `.ipa` link as Option B. See https://github.com/xtool-org/xtool for setup.
 
-## After installing (all options)
+## After installing (all iPhone options)
 
 1. On the iPhone, open **Settings → General → VPN & Device Management**, tap your Apple ID, then **Trust**.
 2. If iOS asks for **Developer Mode**: **Settings → Privacy & Security → Developer Mode** → on, and let it restart.
 3. Open Kovra, create an account, and confirm the 6-digit code from your email.
-4. Add friends by username (You → Social → Friends), join a group, start a workout, and try the competitions.
+4. Add friends by username (Home → Friends → Your friends), join a group, start a workout, and try the competitions.
 
 ## What to try
 
@@ -55,9 +73,10 @@ Use the same `.ipa` link as Option B. See https://github.com/xtool-org/xtool for
 - Friends: add each other, comment on posts, nudge someone to train, see who's **training now**.
 - Groups: join one and chat.
 - Reels: post a meal photo or a **meal timelapse**.
+- Friends challenges: Home → Friends → Start a challenge, send a friend the code, and take your gym selfies.
 - Competitions: enter today's, film an attempt, review others after it ends.
 
 ## Known limits
 
-- No push notifications on sideloaded apps; the feed refreshes who's training every minute.
-- If the app stops opening after a week, it just needs refreshing (SideStore) or re-installing (Sideloadly).
+- No push notifications yet; the feed refreshes who's training every minute.
+- iPhone: if the app stops opening after a week, it just needs refreshing (SideStore) or re-installing (Sideloadly).
