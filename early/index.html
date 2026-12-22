@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kovra early access</title>
+<meta name="description" content="Compete on your lifts for real cash prizes, and track your food, workouts and strength rank. Join the Kovra early access list.">
+<meta property="og:title" content="Kovra early access">
+<meta property="og:description" content="Lift heavy. Win real money.">
+<meta name="theme-color" content="#111113">
+<link rel="icon" href="a/icon.png">
+<link rel="preload" href="a/sora.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Sora;src:url(a/sora.woff2) format("woff2");font-weight:100 800;font-display:swap}
+@font-face{font-family:Inter;src:url(a/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* Brand deck v5. Gaps only use its steps: 4 8 12 16 24 32 48. */
+*{box-sizing:border-box;min-width:0;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:#111113;color:#F2F2F3;font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(34px,9.4vw,60px);font-weight:800}h1 span{display:block}
+h2{font-size:clamp(32px,4.6vw,44px);font-weight:700}
+h3{font-size:24px;font-weight:700}
+img{display:block;max-width:100%;height:auto}
+.in{max-width:1120px;margin:auto;padding:48px 24px}
+.dark{background:#111113;--soft:#9A9AA2}.light{background:#F2F2F0;color:#111113;--soft:#5A5A60}.green{background:#1E7A45}
+.soft{color:var(--soft)}
+.brand{display:flex;align-items:center;gap:8px;font:700 20px Sora,system-ui,sans-serif}
+.hero{display:grid;gap:32px;padding-block:24px 0;overflow:hidden}
+.copy{display:grid;gap:24px;align-content:center;max-width:560px}
+.copy>.soft{font-size:18px}
+form{display:grid;gap:8px}
+label{font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+input{flex:1 1 220px;height:52px;padding:0 16px;border:1px solid #6C6C75;border-radius:12px;background:#1A1A1D;color:inherit;font:inherit}
+button,.btn{flex:0 0 auto;min-height:52px;padding:12px 24px;border:0;border-radius:26px;background:#3DBE72;color:#111113;font:600 17px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .12s}
+button:active,.btn:active{transform:scale(.97)}
+button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid #3DBE72;outline-offset:3px}
+.btn{display:inline-flex;align-items:center}
+.err{color:#FF8A8A}.err:empty{display:none}
+.small{font-size:14px}
+.done{display:grid;gap:12px}.done h2{outline:0}.done b{overflow-wrap:anywhere}
+.done a{color:#3DBE72}
+.poster{position:relative;height:430px;border-radius:24px;overflow:hidden;margin-bottom:32px}
+.poster img{width:100%;height:100%;object-fit:cover;object-position:50% 75%}
+.poster::after{content:"";position:absolute;inset:0;background:#111113;opacity:.55}
+.poster p{position:absolute;z-index:1;inset:auto 24px 24px;display:grid;gap:4px}
+.poster strong{font:800 72px/1 Sora,system-ui,sans-serif;letter-spacing:-.03em}
+.steps{display:grid;gap:24px;list-style:none;padding:0}.steps li{display:grid;gap:8px;align-content:start}
+.sum{display:grid;gap:16px;border-top:1px solid #5FA37C;padding-top:24px;justify-self:stretch}
+dl{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:16px}dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:4px}
+dt{font-size:14px}dd{margin:0;font:800 clamp(34px,9vw,60px)/1 Sora,system-ui,sans-serif;letter-spacing:-.03em}
+.head{display:grid;gap:16px;max-width:620px}
+.ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 8px;padding:32px 0 0;list-style:none}
+.ladder li{display:grid;justify-items:center;gap:8px;font:600 clamp(12px,3.4vw,16px) Sora,system-ui,sans-serif}
+.ladder svg{width:clamp(48px,11vw,80px)}
+.two{display:grid;gap:48px}
+.two>div{display:grid;gap:24px;align-content:start}
+.shot{height:360px;border-radius:24px;overflow:hidden;background:#F2F2F0}
+.shot img{width:min(100%,340px);margin:auto}
+.txt{display:grid;gap:8px}
+.green .in{display:grid;gap:32px;justify-items:start}
+.two .close{gap:24px;justify-items:start;padding-top:32px}
+footer .in{display:grid;gap:8px;padding-block:32px}
+footer a{color:inherit}
+@media(min-width:800px){
+ .hero{grid-template-columns:1.25fr 1fr;grid-template-rows:auto 1fr;gap:0 48px}
+ .hero .brand{grid-column:1/-1}.copy{padding-block:32px 48px}
+ .poster{height:600px;margin:0 0 48px}.steps{grid-template-columns:repeat(3,1fr);gap:32px}.close{grid-column:1/-1}
+ dl{justify-content:start;gap:32px 80px}
+ .in{padding-block:80px}.hero{padding-block:24px 0}
+ .ladder{grid-template-columns:repeat(6,1fr);gap:32px 16px}
+ .two{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button,.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="dark"><div class="in hero">
+  <p class="brand"><svg width="36" height="36" viewBox="140 140 744 744" aria-hidden="true"><circle cx="512" cy="512" r="330" fill="none" stroke="#2C2C2E" stroke-width="77"/><path d="M512 182A330 330 0 1 1 182 512" fill="none" stroke="#3DBE72" stroke-width="77" stroke-linecap="round"/><path d="M332 512H692" stroke="#F2F2F3" stroke-width="45"/><path d="M332 445V580M692 445V580" stroke="#F2F2F3" stroke-width="37" stroke-linecap="round"/><path d="M383 412V612M641 412V612" stroke="#F2F2F3" stroke-width="45" stroke-linecap="round"/></svg>Kovra</p>
+  <div class="copy">
+    <h1><span>Lift heavy. </span><span>Win real money.</span></h1>
+    <p class="soft">Enter a lifting competition, film your set and win cash if you place. Kovra also tracks your food, workouts and strength rank, free. Join the list and you get in early.</p>
+    <form id="join" novalidate>
+      <label for="email">Your email</label>
+      <div class="row">
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="you@example.com" aria-describedby="err note" required>
+        <button id="go">Get early access</button>
+      </div>
+      <p id="err" class="err" role="alert"></p>
+      <p id="note" class="soft small">We’ll only email you about getting into Kovra.</p>
+    </form>
+    <div id="done" class="done" hidden>
+      <h2 id="place" tabindex="-1"></h2>
+      <p class="soft">We’ll email <b id="who"></b> when it’s your turn. Invites go out in the order people joined.</p>
+      <p><a href="https://www.instagram.com/kovra_app/">Follow @kovra_app</a> to see it come together.</p>
+    </div>
+  </div>
+  <div class="poster"><img src="a/deadlift.webp" width="667" height="1000" alt="A lifter pulling a loaded bar off the floor">
+    <p><span>Example: weekly biggest deadlift</span><strong>$45.50</strong><span>each for the top 2 when 20 lifters enter at $5, with their $5 back included</span></p></div>
+</div></section>
+
+<section class="green"><div class="in">
+  <h2>How you win</h2>
+  <ol class="steps">
+    <li><h3>Put in $5</h3><p>Pick a weekly or monthly competition: biggest bench, squat, deadlift or press, pound for pound, or most improved.</p></li>
+    <li><h3>Film your lift</h3><p>Record it in the app while you say a fresh code. The other entrants check it, and a person watches every winning video.</p></li>
+    <li><h3>Place in the top 10%</h3><p>You get your $5 back plus an even share of the losers’ entries. If you don’t place, you lose your $5.</p></li>
+  </ol>
+  <div class="sum"><p>With 20 lifters in at $5</p>
+    <dl><div><dt>Goes in</dt><dd>$100</dd></div><div><dt>Split by the top 2</dt><dd>$91</dd></div><div><dt>Kovra keeps</dt><dd>$9</dd></div></dl></div>
+  <p class="small">Paid competitions open when Kovra launches. Prizes are in Canadian dollars and depend on how many people enter. 18+, in Canada and the US states that allow it. Void where prohibited. Daily competitions are free.</p>
+</div></section>
+
+<section class="light"><div class="in">
+  <div class="head"><h2>What rank is your bench?</h2>
+  <p class="soft">Log your lifts and Kovra compares your best one-rep max with your bodyweight. Twelve ranks for squat, bench, deadlift, press and row.</p></div>
+  <ol id="ladder" class="ladder"></ol>
+</div></section>
+
+<section class="dark"><div class="in two">
+  <div><div class="shot"><img src="a/food.webp" width="640" height="1333" loading="lazy" alt="Kovra’s Food page: 975 calories left today, with protein, carbs, fat, fiber, vitamin C and sodium around the ring"></div>
+  <div class="txt"><h3>Eat right</h3><p class="soft">Search, scan or quick add a meal in seconds. Your food log stays on your phone.</p></div></div>
+  <div><div class="shot"><img src="a/nutrients.webp" width="640" height="1333" loading="lazy" alt="Kovra’s Nutrients page: progress bars for calories, protein, fiber, potassium, calcium, iron and more"></div>
+  <div class="txt"><h3>See every vitamin</h3><p class="soft">Every vitamin and mineral, with what you’ve had and what you’re short on.</p></div></div>
+  <div class="close"><h2>Get in before your friends do.</h2><a class="btn" href="#join" id="up">Get early access</a></div>
+</div></section>
+</main>
+<footer class="dark"><div class="in small soft">
+  <p>We save your email and when you joined, only to run early access. Want off the list? Message <a href="https://www.instagram.com/kovra_app/">@kovra_app</a> and we’ll delete it.</p>
+  <p>App screens show sample data.</p>
+</div></footer>
+
+<script>
+{
+  // On localhost, preview.mjs answers instead, so testing never touches the real list.
+  const LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
+  const API = LOCAL ? '' : 'https://saihewmxdlkcqjgndexm.supabase.co';
+  const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNhaWhld214ZGxrY3FqZ25kZXhtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc0NjU0MjAsImV4cCI6MjExMzA0MTQyMH0.isl0t8xRyLOj3f5DZ7sPxBNHmQA7NCW-p_RnKh-2ncs'; // public by design: it can only add to the list
+  const $ = id => document.getElementById(id);
+
+  $('join').addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = $('email').value.trim();
+    $('err').textContent = '';
+    $('email').removeAttribute('aria-invalid');
+    const wrong = msg => { $('err').textContent = msg; $('email').focus(); };
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s.]+$/.test(email)) { $('email').setAttribute('aria-invalid', 'true'); return wrong('Check your email. It should look like you@example.com.'); }
+    $('go').disabled = true; $('go').textContent = 'Joining…';
+    try {
+      const r = await fetch(`${API}/rest/v1/rpc/join_waitlist`, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY }, body: JSON.stringify({ address: email }) });
+      if (!r.ok) throw new Error(r.status);
+      $('place').textContent = `You’re #${Number(await r.json()).toLocaleString('en')} on the list.`;
+      $('who').textContent = email;
+      $('join').hidden = true; $('done').hidden = false; $('place').focus(); $('up').hidden = true;
+    } catch {
+      wrong('That didn’t go through. Try again in a minute.');
+    } finally { $('go').disabled = false; $('go').textContent = 'Get early access'; }
+  });
+  $('up').addEventListener('click', () => $('email').focus({ preventScroll: true }));
+
+  // The app's rank badges (FitTrack/Emblem.js).
+  const SHAPE = {
+    coin: '<circle cx="32" cy="32" r="29"/>', hex: '<path d="M32 3 57.5 17.5V46.5L32 61 6.5 46.5V17.5Z"/>',
+    shield: '<path d="M32 3 57 11V30C57 46.5 46.5 56.5 32 61.5 17.5 56.5 7 46.5 7 30V11Z"/>', gem: '<path d="M17 7H47L61 24 32 61 3 24Z"/>',
+    star: '<path d="M32 2 39.6 13.6 53.2 10.8 50.4 24.4 62 32 50.4 39.6 53.2 53.2 39.6 50.4 32 62 24.4 50.4 10.8 53.2 13.6 39.6 2 32 13.6 24.4 10.8 10.8 24.4 13.6Z"/>',
+  };
+  const line = (d, w) => `<path d="${d}" fill="none" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const chev = n => [...Array(n)].map((_, i) => { const y = (i - (n - 1) / 2) * 10; return line(`M19 ${34 + y} 32 ${25 + y} 45 ${34 + y}`, 5); }).join('');
+  const facets = line('M3 24H61M17 7 25 24 32 61M47 7 39 24 32 61M25 24 32 7 39 24', 2.4);
+  const star = `<path stroke="none" d="M${[...Array(10)].map((_, i) => { const r = i % 2 ? 6.75 : 15, a = -Math.PI / 2 + i * Math.PI / 5; return `${(32 + r * Math.cos(a)).toFixed(2)} ${(32 + r * Math.sin(a)).toFixed(2)}`; }).join('L')}Z"/>`;
+  const rings = '<g fill="none" stroke-width="3"><circle cx="32" cy="32" r="14"/><circle cx="32" cy="32" r="7"/><circle cx="32" cy="32" r="1.5"/></g>';
+  $('ladder').innerHTML = [
+    ['Wood', 'coin', rings, '#6f4b2b', '#a77a4c', '#ecd3ad'], ['Iron', 'hex', chev(1), '#555a63', '#8b9099', '#f1f2f4'],
+    ['Bronze', 'shield', chev(1), '#8b5329', '#c7834d', '#fde6d0'], ['Steel', 'shield', chev(2), '#4c6987', '#7d9bbb', '#edf4fc'],
+    ['Silver', 'shield', chev(3), '#7d8591', '#bcc2cb', '#ffffff'], ['Titanium', 'hex', '<path stroke="none" d="M35 13 21 35H31L28 51 43 28H33Z"/>', '#566a4e', '#8ca282', '#f2f8ee'],
+    ['Gold', 'shield', star, '#a3740d', '#e3ae36', '#fff5d4'], ['Emerald', 'gem', facets, '#1c7a4a', '#33b574', '#c4f2da'],
+    ['Platinum', 'star', star, '#4c8d86', '#86c8c0', '#f2fffd'], ['Ruby', 'gem', facets, '#982034', '#de465d', '#ffcbd4'],
+    ['Diamond', 'gem', facets + '<path stroke="none" d="M50 4 52 9 57 11 52 13 50 18 48 13 43 11 48 9Z"/>', '#2b69aa', '#5aa5ec', '#e2f1ff'],
+    ['Legend', 'star', '<path stroke="none" d="M15 40 17 21 25.5 29 32 16 38.5 29 47 21 49 40Z"/>' + line('M15 46H49', 4), '#673fae', '#a479e6', '#ffe58a'],
+  ].map(([name, shape, glyph, rim, face, ink]) => {
+    const t = 'transform="translate(5.12 5.12) scale(.84)"';
+    return `<li><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="${rim}">${SHAPE[shape]}</g><g fill="${face}" ${t}>${SHAPE[shape]}</g><g fill="${ink}" stroke="${ink}" ${t}>${glyph}</g></svg>${name}</li>`;
+  }).join('');
+}
+</script>
+</body>
+</html>
