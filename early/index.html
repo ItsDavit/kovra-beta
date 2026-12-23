@@ -7,6 +7,12 @@
 <meta name="description" content="Train with your friends and win real money from your workouts. Join the Kovra early access list.">
 <meta property="og:title" content="Kovra early access">
 <meta property="og:description" content="Train with friends. Win real money.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://itsdavit.github.io/kovra-beta/early/">
+<meta property="og:image" content="https://itsdavit.github.io/kovra-beta/early/a/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#111113">
 <link rel="icon" href="a/icon.png">
 <link rel="preload" href="a/sora.woff2" as="font" type="font/woff2" crossorigin>
@@ -198,7 +204,7 @@ footer a{color:inherit}
     try {
       const r = await fetch(`${API}/rest/v1/rpc/join_waitlist`, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY }, body: JSON.stringify({ address: email }) });
       if (!r.ok) throw new Error(r.status);
-      $('place').textContent = `You’re #${Number(await r.json()).toLocaleString('en')} on the list.`;
+      $('place').textContent = 'You’re on the list.';
       $('who').textContent = email;
       $('join').hidden = true; $('done').hidden = false; $('place').focus(); $('up').hidden = true;
     } catch {
