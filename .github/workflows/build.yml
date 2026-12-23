@@ -1,0 +1,72 @@
+# Builds Kovra for iPhone (unsigned .ipa) and Android (unsigned .apk) from an encrypted copy of the app's code, attached to a
+# temporary prerelease and deleted after the build. The key is the BUNDLE_KEY secret, made fresh for each build and deleted too.
+# Started by build-public.sh in the private repo. The Android signing key is never here: the .apk is signed on Kovra's computer.
+name: Build the apps
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: Prerelease holding source.enc, required: true }
+      sha256: { description: SHA-256 of source.enc, required: true }
+permissions: { contents: read }
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix: { include: [{ app: android, os: ubuntu-latest }, { app: ios, os: macos-latest }] }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    defaults: { run: { shell: bash } }
+    steps:
+      - name: Unlock the code
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.tag }}", SUM: "${{ inputs.sha256 }}", KEY: "${{ secrets.BUNDLE_KEY }}" }
+        run: |
+          set -eo pipefail
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern source.enc
+          echo "$SUM  source.enc" | shasum -a 256 -c -
+          mkdir app && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -md sha256 -pass env:KEY -in source.enc | tar -xz -C app
+          rm source.enc
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+        working-directory: app
+      # ---------- Android ----------
+      - if: matrix.app == 'android'
+        uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - if: matrix.app == 'android'
+        name: Build the .apk (unsigned)
+        working-directory: app
+        run: |
+          set -eo pipefail
+          npx expo prebuild -p android --no-install
+          # a rising build number (year, day of year, time UTC) so phones accept each build as an update
+          sed -i -E "s/versionCode [0-9]+/versionCode $(date -u +%y%j%H%M)/" android/app/build.gradle
+          grep versionCode android/app/build.gradle
+          (cd android && ./gradlew assembleRelease --no-daemon -q -PreactNativeArchitectures=arm64-v8a,armeabi-v7a,x86_64)
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          mkdir -p ../out && cp android/app/build/outputs/apk/release/app-release.apk ../out/app.apk
+          cp "$BT/lib/apksigner.jar" ../out/
+          "$BT/aapt2" dump badging ../out/app.apk | grep -E "^package|sdkVersion|native-code|uses-permission"
+          "$BT/zipalign" -c -P 16 4 ../out/app.apk && echo aligned
+      # ---------- iPhone (same steps as the private repo's ios-sideload.yml) ----------
+      - if: matrix.app == 'ios'
+        name: Build the .ipa (unsigned)
+        working-directory: app
+        run: |
+          set -eo pipefail
+          sudo xcode-select -s "$(ls -d /Applications/Xcode*.app | grep -v beta | sort -V | tail -1)"; xcodebuild -version
+          npx expo prebuild -p ios --no-install
+          cd ios && pod install
+          WS=$(ls -d *.xcworkspace | head -1); SCHEME="${WS%.xcworkspace}"
+          xcodebuild -workspace "$WS" -scheme "$SCHEME" -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath build/dd CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            ENABLE_DEBUG_DYLIB=NO ENABLE_PREVIEWS=NO -quiet build
+          mkdir -p build/Payload ../../out && cp -R build/dd/Build/Products/Release-iphoneos/*.app build/Payload/
+          V=$(date -u +%y%m%d%H%M) # a rising build number so SideStore sees each build as an update
+          for P in build/Payload/*.app/Info.plist build/Payload/*.app/PlugIns/*.appex/Info.plist; do [ -f "$P" ] && /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $V" "$P"; done
+          if ls build/Payload/*.app/PlugIns/*.appex/*.debug.dylib >/dev/null 2>&1; then echo "debug dylib still in the widget"; exit 1; fi
+          (cd build && zip -qry ../../../out/Kovra-unsigned.ipa Payload)
+          rm -rf build/Payload/*.app/PlugIns && (cd build && zip -qry ../../../out/Kovra-no-widgets.ipa Payload)
+          ls -la ../../out
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ matrix.app }}", path: out/*, retention-days: 1 }
