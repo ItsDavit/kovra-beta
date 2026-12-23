@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kovra early access</title>
-<meta name="description" content="Train with your friends and win real money from your workouts. Join the Kovra early access list.">
+<meta name="description" content="Pick your gym days with your friends, prove them with a selfie, and compete with everyone. Join the Kovra early access list.">
 <meta property="og:title" content="Kovra early access">
-<meta property="og:description" content="Train with friends. Win real money.">
+<meta property="og:description" content="Train with friends. Then beat them.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://itsdavit.github.io/kovra-beta/early/">
-<meta property="og:image" content="https://itsdavit.github.io/kovra-beta/early/a/card.jpg">
+<meta property="og:image" content="https://itsdavit.github.io/kovra-beta/early/a/card.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -60,7 +60,7 @@ button:disabled{opacity:.6;cursor:default}
 .poster img{width:100%;height:100%;object-fit:cover;object-position:50% 75%}
 .poster::after{content:"";position:absolute;inset:0;background:#111113;opacity:.55}
 .poster p{position:absolute;z-index:1;inset:auto 24px 24px;display:grid;gap:4px}
-.poster strong{font:800 72px/1 Sora,system-ui,sans-serif;letter-spacing:-.03em}
+.poster strong{font:800 44px/1.05 Sora,system-ui,sans-serif;letter-spacing:-.03em}
 .steps{display:grid;gap:24px;list-style:none;padding:0}.steps li{display:grid;gap:8px;align-content:start}
 .head{display:grid;gap:16px;max-width:620px}
 .ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 8px;padding:32px 0 0;list-style:none}
@@ -92,8 +92,8 @@ footer a{color:inherit}
 <section class="dark"><div class="in hero">
   <p class="brand"><svg width="36" height="36" viewBox="140 140 744 744" aria-hidden="true"><circle cx="512" cy="512" r="330" fill="none" stroke="#2C2C2E" stroke-width="77"/><path d="M512 182A330 330 0 1 1 182 512" fill="none" stroke="#3DBE72" stroke-width="77" stroke-linecap="round"/><path d="M332 512H692" stroke="#F2F2F3" stroke-width="45"/><path d="M332 445V580M692 445V580" stroke="#F2F2F3" stroke-width="37" stroke-linecap="round"/><path d="M383 412V612M641 412V612" stroke="#F2F2F3" stroke-width="45" stroke-linecap="round"/></svg>Kovra</p>
   <div class="copy">
-    <h1><span>Train with friends. </span><span>Win real money.</span></h1>
-    <p class="soft">Put money on your gym days with your friends. Miss your days and you’re out. Whoever makes it splits the prize pool. Join the list and you get in early.</p>
+    <h1><span>Train with friends. </span><span>Then beat them.</span></h1>
+    <p class="soft">Pick your gym days with your friends and prove each one with a selfie. Miss your days and you’re out. Join the list and you get in early.</p>
     <form id="join" novalidate>
       <label for="email">Your email</label>
       <div class="row">
@@ -113,23 +113,23 @@ footer a{color:inherit}
     </div>
   </div>
   <div class="poster"><img src="a/deadlift.webp" width="667" height="1000" alt="A lifter pulling a loaded bar off the floor">
-    <p><span>Example: weekly biggest deadlift</span><strong>$45.50</strong><span>each for the top 2 when 20 lifters enter at $5, with their $5 back included</span></p></div>
+    <p><span>Every week</span><strong>Biggest deadlift</strong><span>Film your heaviest single. Free to enter.</span></p></div>
 </div></section>
 
 <section class="green"><div class="in">
   <h2>Challenge your friends</h2>
   <ol class="steps">
-    <li><h3>Put in the same</h3><p>Pick an amount and how many gym days a week. Or play for free.</p></li>
+    <li><h3>Pick your days</h3><p>Choose how many gym days a week and for how long, then send your friends the code. It’s free.</p></li>
     <li><h3>Prove every gym day</h3><p>Take a gym selfie in the app each day you go. Your friends check it.</p></li>
-    <li><h3>Don’t miss</h3><p>Miss your days and you lose what you put in. Make it and you win an even share of the prize pool.</p></li>
+    <li><h3>Don’t miss</h3><p>Miss your days and you’re out. Last ones standing win.</p></li>
   </ol>
   <h2>Or take on everyone</h2>
   <ol class="steps">
-    <li><h3>Put in $5</h3><p>Pick a weekly or monthly competition: biggest bench, squat, deadlift or press, pound for pound, or most improved.</p></li>
-    <li><h3>Film your lift</h3><p>Record it in the app while you say a fresh code. The other entrants check it, and a person watches every winning video.</p></li>
-    <li><h3>Place in the top 10%</h3><p>You win an even share of the prize pool. If you don’t place, you lose your $5.</p></li>
+    <li><h3>Pick a competition</h3><p>There’s a new one every day, plus weekly and monthly ones: biggest bench, squat, deadlift or press, pound for pound, or most improved.</p></li>
+    <li><h3>Film your lift</h3><p>Record it in the app while you say a fresh code. The other entrants check it.</p></li>
+    <li><h3>Place in the top 10%</h3><p>Scores stay hidden until the end, then the top 10% win.</p></li>
   </ol>
-  <p class="small">Paid challenges and competitions open when Kovra launches. Prizes are in Canadian dollars and depend on how many people enter. 18+, in Canada and the US states that allow it. Void where prohibited. Daily competitions are free.</p>
+  <p class="small">Every challenge and competition is free to enter.</p>
 </div></section>
 
 <section class="light"><div class="in">
@@ -213,7 +213,7 @@ footer a{color:inherit}
   });
   $('invite').addEventListener('click', async () => {
     const url = location.origin + location.pathname;
-    const text = 'Train with me on Kovra. We put money on our gym days, and whoever makes it splits the prize pool. Get on the early access list:';
+    const text = 'Train with me on Kovra. We pick our gym days, and whoever skips is out. Get on the early access list:';
     if (navigator.share) {
       try { return await navigator.share({ text, url }); } catch (e) { if (e.name === 'AbortError') return; }
     }

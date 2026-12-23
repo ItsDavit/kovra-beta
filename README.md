@@ -2,7 +2,7 @@
 
 Thanks for testing Kovra: food, lifting, ranks and friends in one app. This is an early test build, so expect rough edges and **tell us everything**: in the app go to **You → Settings → Send feedback** (Like, Dislike, Bug or Idea).
 
-Some competitions and friends challenges have an entry fee. You always see the amount before paying, and they are 18+. Everything else is free, so stick to the free ones while testing.
+Everything in Kovra is free to enter: every competition and every challenge with friends.
 
 **Android:** [download Kovra.apk](https://github.com/ItsDavit/kovra-beta/releases/latest/download/Kovra.apk) and tap it ([steps](#android-install-the-app)). **iPhone:** use [Expo Go](#easiest-expo-go-no-computer-iphone-or-android), or [sideload the full app](#or-sideload-the-full-app-iphone).
 

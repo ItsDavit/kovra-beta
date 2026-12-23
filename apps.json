@@ -12,7 +12,7 @@
       "bundleIdentifier": "com.kovra.app",
       "developerName": "Kovra",
       "subtitle": "Food, lifting, ranks and friends.",
-      "localizedDescription": "Track calories, micronutrients and workouts, climb strength ranks, bet your friends you’ll all make it to the gym, and enter competitions. Everything you log is saved to your account.",
+      "localizedDescription": "Track calories, micronutrients and workouts, climb strength ranks, hold your friends to their gym days, and enter competitions. Everything you log is saved to your account.",
       "iconURL": "https://raw.githubusercontent.com/ItsDavit/kovra-beta/main/icon.png",
       "tintColor": "1e7a45",
       "category": "lifestyle",
