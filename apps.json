@@ -24,13 +24,22 @@
           "NSFaceIDUsageDescription": "Allow Kovra to access your Face ID biometric data.",
           "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow Kovra to access your location",
           "NSLocationAlwaysUsageDescription": "Allow Kovra to access your location",
-          "NSLocationWhenInUseUsageDescription": "Kovra uses your location only when you tap “Find stores near me”, to list the closest grocery stores.",
+          "NSLocationWhenInUseUsageDescription": "Kovra uses your location only when you tap “Find stores near me” or pick a store chain, to list the closest grocery stores.",
           "NSMicrophoneUsageDescription": "Kovra records sound with challenge videos so your group can hear you say the proof code.",
           "NSMotionUsageDescription": "Allow Kovra to detect your current motion activity",
           "NSPhotoLibraryUsageDescription": "Kovra lets you pick photos and videos of meals and lifts to share as reels with your friends."
         }
       },
       "versions": [
+        {
+          "version": "1.9.5",
+          "buildVersion": "2612240004",
+          "date": "2026-12-24",
+          "localizedDescription": "Everything is free to enter now: every competition, and every challenge with friends. Hidden scores stay hidden, blocked people can't see your selfies, and safer sign-up.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.9.5-2612240004/Kovra.ipa",
+          "size": 25028934,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.9.2",
           "buildVersion": "2612222137",
