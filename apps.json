@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.9.6",
+          "buildVersion": "2612250259",
+          "date": "2026-12-25",
+          "localizedDescription": "Behind-the-scenes work. Nothing looks different yet. Install it over the old one; your data stays.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.9.6-2612250259/Kovra.ipa",
+          "size": 25047753,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.9.5",
           "buildVersion": "2612240004",
           "date": "2026-12-24",
