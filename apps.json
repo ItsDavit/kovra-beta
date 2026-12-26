@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.9.7",
+          "buildVersion": "2612262233",
+          "date": "2026-12-26",
+          "localizedDescription": "New: challenge one friend with a link. They tap Accept, and whoever has more gym days in 7 days wins. Free. When it's over, share a card with the score.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.9.7-2612262233/Kovra.ipa",
+          "size": 25069161,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.9.6",
           "buildVersion": "2612250259",
           "date": "2026-12-25",
