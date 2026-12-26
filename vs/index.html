@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<!-- The page behind a 1v1 invite link. Goes to the public repo as vs/index.html (https://itsdavit.github.io/kovra-beta/vs/#CODE)
+     when invites are released. The code sits after the #, so it never leaves the phone from here. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You’ve been challenged on Kovra</title>
+<meta name="description" content="7 days, you vs a friend. Whoever goes to the gym on more days wins. Free.">
+<meta property="og:title" content="You’ve been challenged on Kovra">
+<meta property="og:description" content="7 days, you vs a friend. Whoever goes to the gym on more days wins. Free.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://itsdavit.github.io/kovra-beta/icon.png">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#111113">
+<style>
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+body{min-height:100dvh;display:grid;align-content:center;background:#111113;color:#F2F2F3;font:17px/1.5 system-ui,-apple-system,sans-serif;padding:48px 24px;text-align:center}
+main{max-width:420px;width:100%;margin:auto}
+.brand{font-weight:800;font-size:20px;margin-bottom:32px}
+h1{font-size:40px;line-height:1.05;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+.soft{color:#9A9AA2}h1+p{margin-top:12px}
+a.b{display:block;border-radius:999px;padding:16px;font-weight:700;text-decoration:none;margin-top:32px;background:#3DBE72;color:#111113}
+a.g{margin-top:12px;background:none;color:#F2F2F3;border:1px solid #6C6C75}
+:focus-visible{outline:3px solid #F2F2F3;outline-offset:3px}
+.small{font-size:15px;margin-top:24px}
+b{color:#F2F2F3;letter-spacing:2px;user-select:all}
+</style>
+</head>
+<body><main>
+<p class="brand">Kovra</p>
+<div id="ok" hidden>
+<h1>You’ve been challenged.</h1>
+<p class="soft">7 days, you vs your friend. Whoever goes to the gym on more days wins. Free.</p>
+<a class="b" id="open">See who it is</a>
+<a class="b g" href="https://itsdavit.github.io/kovra-beta/">I don’t have Kovra yet</a>
+<p class="soft small">Just installed it? Come back to this page and tap the green button. Or in Kovra, go to Home → Friends → Got a code? and type <b id="code"></b></p>
+</div>
+<div id="bad">
+<h1>This link is incomplete.</h1>
+<p class="soft">Ask your friend to send it again, and tap the whole link.</p>
+</div>
+</main>
+<script>
+function show() {
+  var m = /^#([0-9A-F]{10})$/i.exec(location.hash);
+  document.getElementById('ok').hidden = !m; document.getElementById('bad').hidden = !!m;
+  if (!m) return;
+  var code = m[1].toUpperCase();
+  document.getElementById('open').href = 'kovra://vs/' + code;
+  document.getElementById('code').textContent = code;
+}
+show(); addEventListener('hashchange', show);
+</script>
+</body>
+</html>
