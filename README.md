@@ -70,6 +70,7 @@ Use the same `.ipa` link as Option B. See https://github.com/xtool-org/xtool for
 ## What to try
 
 - Log food (search, barcode scan) and a workout; watch your ranks.
+- Lift: tap **How to** next to an exercise. Does the 3D figure move smoothly on your phone?
 - Friends: add each other, comment on posts, nudge someone to train, see who's **training now**.
 - Groups: join one and chat.
 - Reels: post a meal photo or a **meal timelapse**.
