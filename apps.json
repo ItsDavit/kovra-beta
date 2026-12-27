@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.9.8",
+          "buildVersion": "2612270519",
+          "date": "2026-12-27",
+          "localizedDescription": "New: save your progress photos to your account, so a new phone has them too. Only you can see them, and it's your choice: You → Body. Also new: Compete → Prizes shows the competitions that are coming. You can't enter them yet.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.9.8-2612270519/Kovra.ipa",
+          "size": 25076286,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.9.7",
           "buildVersion": "2612262233",
           "date": "2026-12-26",
