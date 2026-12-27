@@ -32,6 +32,15 @@
       },
       "versions": [
         {
+          "version": "1.9.9",
+          "buildVersion": "2612272138",
+          "date": "2026-12-27",
+          "localizedDescription": "New: see how to do an exercise in 3D. In Lift, tap How to next to it: turn the figure, slow it down, see the muscles working and the common mistakes. Adding an exercise? Start typing and pick a name.",
+          "downloadURL": "https://github.com/ItsDavit/kovra-beta/releases/download/v1.9.9-2612272138/Kovra.ipa",
+          "size": 25370815,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.9.8",
           "buildVersion": "2612270519",
           "date": "2026-12-27",
