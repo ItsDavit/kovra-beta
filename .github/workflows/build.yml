@@ -7,12 +7,14 @@ on:
     inputs:
       tag: { description: Prerelease holding source.enc, required: true }
       sha256: { description: SHA-256 of source.enc, required: true }
+      only: { description: "android: skip the iPhone app", default: "" }
 permissions: { contents: read }
 jobs:
   build:
     strategy:
       fail-fast: false
-      matrix: { include: [{ app: android, os: ubuntu-latest }, { app: ios, os: macos-latest }] }
+      matrix:
+        include: "${{ fromJSON(inputs.only == 'android' && '[{\"app\":\"android\",\"os\":\"ubuntu-latest\"}]' || '[{\"app\":\"android\",\"os\":\"ubuntu-latest\"},{\"app\":\"ios\",\"os\":\"macos-latest\"}]') }}"
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     defaults: { run: { shell: bash } }
@@ -42,6 +44,9 @@ jobs:
           # a rising build number (year, day of year, time UTC) so phones accept each build as an update
           sed -i -E "s/versionCode [0-9]+/versionCode $(date -u +%y%j%H%M)/" android/app/build.gradle
           grep versionCode android/app/build.gradle
+          # the default 2 GB runs out while shrinking the app's code
+          sed -i -E 's/^org.gradle.jvmargs=.*/org.gradle.jvmargs=-Xmx6g -XX:MaxMetaspaceSize=1g/' android/gradle.properties
+          grep jvmargs android/gradle.properties
           (cd android && ./gradlew assembleRelease --no-daemon -q -PreactNativeArchitectures=arm64-v8a,armeabi-v7a,x86_64)
           BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           mkdir -p ../out && cp android/app/build/outputs/apk/release/app-release.apk ../out/app.apk
