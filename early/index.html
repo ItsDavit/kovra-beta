@@ -150,7 +150,7 @@ footer a{color:inherit}
   <a class="coffee" target="_blank" rel="noopener" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1a3 3 0 0 1 0 6h-1M8 2v3M13 2v3"/></svg>Buy me a coffee</a>
   <dialog id="coffee" aria-label="Buy me a coffee"><button type="button">Close</button></dialog>
   <p class="tip" hidden>Coffees help build Kovra. They don’t change your place on the list or enter you in a competition.</p>
-  <p>We save your email and when you joined, only to run early access. We also count visits to this page, with nothing about who visited. Want off the list? Message <a href="https://www.instagram.com/kovra_app/">@kovra_app</a> and we’ll delete it.</p>
+  <p>We save your email, when you joined and which of our links you came from, only to run early access. We also count visits to this page, with nothing about who visited. Want off the list? Message <a href="https://www.instagram.com/kovra_app/">@kovra_app</a> and we’ll delete it.</p>
   <p>App screens show sample data.</p>
 </div></footer>
 
@@ -202,7 +202,7 @@ footer a{color:inherit}
     if (!/^[^@\s]+@[^@\s]+\.[^@\s.]+$/.test(email)) { $('email').setAttribute('aria-invalid', 'true'); return wrong('Check your email. It should look like you@example.com.'); }
     $('go').disabled = true; $('go').textContent = 'Joining…';
     try {
-      const r = await fetch(`${API}/rest/v1/rpc/join_waitlist`, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY }, body: JSON.stringify({ address: email }) });
+      const r = await fetch(`${API}/rest/v1/rpc/join_waitlist`, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY }, body: JSON.stringify({ address: email, source: new URLSearchParams(location.search).get('from') }) });
       if (!r.ok) throw new Error(r.status);
       $('place').textContent = 'You’re on the list.';
       $('who').textContent = email;
